@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_nav_today"
+        android:title="@string/nav_today" />
+    <item
+        android:id="@+id/calendarFragment"
+        android:icon="@drawable/ic_nav_calendar"
+        android:title="@string/nav_calendar" />
+    <item
+        android:id="@+id/companyFragment"
+        android:icon="@drawable/ic_nav_company"
+        android:title="@string/nav_company" />
+    <item
+        android:id="@+id/lifeFragment"
+        android:icon="@drawable/ic_nav_life"
+        android:title="@string/nav_life" />
+    <item
+        android:id="@+id/jobsFragment"
+        android:icon="@drawable/ic_nav_jobs"
+        android:title="@string/nav_jobs" />
+</menu>

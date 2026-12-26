@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:paddingBottom="90dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Month Switcher -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView android:id="@+id/btnPrevMonth" android:layout_width="36dp" android:layout_height="36dp" android:background="@drawable/bg_circle_badge" android:contentDescription="@null" android:padding="6dp" android:src="@drawable/ic_chevron_left" />
+            <TextView android:id="@+id/tvMonth" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:textColor="@color/text_primary" android:textSize="18sp" android:textStyle="bold" />
+            <ImageView android:id="@+id/btnNextMonth" android:layout_width="36dp" android:layout_height="36dp" android:background="@drawable/bg_circle_badge" android:contentDescription="@null" android:padding="6dp" android:src="@drawable/ic_chevron_right" />
+        </LinearLayout>
+
+        <!-- Net Salary Hero Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_language_item_selected"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/net_salary"
+                android:textColor="#E0E7FF"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/tvNetSalary"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="@color/white"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvPaidDaysSub"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="#C7D2FE"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Action Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSalaryConfig"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:paddingHorizontal="10dp"
+                android:text="@string/salary_config_btn"
+                android:textSize="13sp"
+                app:cornerRadius="14dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAddAdjustment"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:paddingHorizontal="10dp"
+                android:text="@string/add_adjustment"
+                android:textSize="13sp"
+                app:cornerRadius="14dp" />
+        </LinearLayout>
+
+        <!-- Breakdown Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card_glass"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="4dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/gross_salary" android:textColor="@color/text_primary" android:textSize="14sp" android:textStyle="bold" />
+                <TextView android:id="@+id/tvGrossValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_primary" android:textSize="14sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="6dp" android:background="@color/divider" />
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="3dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/work_salary" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                <TextView android:id="@+id/tvWorkSalaryValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_primary" android:textSize="13sp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="3dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/ot_salary" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                <TextView android:id="@+id/tvOtValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/status_purple" android:textSize="13sp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="3dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/allowance_total" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                <TextView android:id="@+id/tvAllowanceValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_primary" android:textSize="13sp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="3dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/bonus_total" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                <TextView android:id="@+id/tvBonusValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/status_success" android:textSize="13sp" />
+            </LinearLayout>
+
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="6dp" android:background="@color/divider" />
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="3dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/insurance_total" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                <TextView android:id="@+id/tvInsuranceValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/status_danger" android:textSize="13sp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="3dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/pit_tax" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                <TextView android:id="@+id/tvPitValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/status_danger" android:textSize="13sp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="3dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/other_deduction" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                <TextView android:id="@+id/tvDeductionValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/status_danger" android:textSize="13sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- 6-Month Bar Chart Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card_glass"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/salary_6m_chart"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <com.thainh.daily.check.core.ui.view.BarChartView
+                android:id="@+id/barChartSalary"
+                android:layout_width="match_parent"
+                android:layout_height="155dp"
+                android:layout_marginTop="8dp" />
+        </LinearLayout>
+
+        <!-- Monthly Adjustments -->
+        <TextView
+            android:id="@+id/tvEmptyAdj"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:padding="12dp"
+            android:text="@string/empty_list"
+            android:textColor="@color/text_muted"
+            android:textSize="13sp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rcvAdjustments"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:nestedScrollingEnabled="false" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

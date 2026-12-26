@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand & Primary (Dark) -->
+    <color name="primary">#818CF8</color>
+    <color name="primary_dark">#4F46E5</color>
+    <color name="primary_light">#A5B4FC</color>
+    <color name="primary_container">#312E81</color>
+    <color name="on_primary">#0F172A</color>
+    <color name="on_primary_container">#E0E7FF</color>
+
+    <!-- Feature Accents (Dark) -->
+    <color name="accent_calendar">#F87171</color>
+    <color name="accent_calendar_soft">#451A1A</color>
+    <color name="accent_company">#60A5FA</color>
+    <color name="accent_company_soft">#172554</color>
+    <color name="accent_life">#34D399</color>
+    <color name="accent_life_soft">#064E3B</color>
+    <color name="accent_job">#FBBF24</color>
+    <color name="accent_job_soft">#451A03</color>
+
+    <!-- Semantic Status (Dark) -->
+    <color name="status_success">#4ADE80</color>
+    <color name="status_success_soft">#14532D</color>
+    <color name="status_warning">#FBBF24</color>
+    <color name="status_warning_soft">#451A03</color>
+    <color name="status_danger">#F87171</color>
+    <color name="status_danger_soft">#450A0A</color>
+    <color name="status_info">#60A5FA</color>
+    <color name="status_info_soft">#1E3A5F</color>
+    <color name="status_purple">#A78BFA</color>
+    <color name="status_purple_soft">#2E1065</color>
+
+    <!-- Surfaces & Text (Dark) -->
+    <color name="surface_base">#0B1120</color>
+    <color name="surface_card">#D91E293B</color>
+    <color name="surface_card_solid">#1E293B</color>
+    <color name="surface_card_alt">#0F172A</color>
+    <color name="surface_stroke">#334155</color>
+    <color name="surface_nav">#EB0F172A</color>
+    <color name="divider">#334155</color>
+
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#CBD5E1</color>
+    <color name="text_muted">#64748B</color>
+    <color name="icon_tint">#CBD5E1</color>
+
+    <!-- Background gradient stops (Dark) -->
+    <color name="bg_aurora_start">#0F172A</color>
+    <color name="bg_aurora_center">#1E1B4B</color>
+    <color name="bg_aurora_end">#0F293A</color>
+
+    <color name="bg_tet_start">#2A1215</color>
+    <color name="bg_tet_center">#3B1A16</color>
+    <color name="bg_tet_end">#1F1710</color>
+
+    <color name="bg_ocean_start">#0B1E2D</color>
+    <color name="bg_ocean_center">#0F2D3A</color>
+    <color name="bg_ocean_end">#0A1926</color>
+
+    <color name="bg_forest_start">#0B2219</color>
+    <color name="bg_forest_center">#122B21</color>
+    <color name="bg_forest_end">#0A1A14</color>
+
+    <color name="bg_minimal_start">#090D16</color>
+    <color name="bg_minimal_center">#111827</color>
+    <color name="bg_minimal_end">#1E293B</color>
+</resources>

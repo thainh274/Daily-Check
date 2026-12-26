@@ -1,3 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Daily Check</string>
+    <string name="app_name" translatable="false">Daily Check</string>
+    <string name="arrow_right" translatable="false">→</string>
+    <string name="day_hint">Ngày (1-31)</string>
+    <string name="month_hint">Tháng (1-12)</string>
+    <string name="offer_start_date_hint">Ngày bắt đầu</string>
+    <string name="app_tagline">Trợ lý lịch trình, công việc &amp; cuộc sống</string>
+
+    <!-- Splash & Language -->
+    <string name="splash_loading">Đang khởi tạo dữ liệu…</string>
+    <string name="select_language">Ngôn ngữ</string>
+    <string name="apply">Áp dụng</string>
+    <string name="choose_language_hint">Vui lòng chọn ngôn ngữ</string>
+    <string name="default_badge">Mặc định</string>
+
+    <!-- Bottom Nav (Concise) -->
+    <string name="nav_today">Hôm nay</string>
+    <string name="nav_calendar">Lịch</string>
+    <string name="nav_company">Công ty</string>
+    <string name="nav_life">Đời sống</string>
+    <string name="nav_jobs">Phỏng vấn</string>
+
+    <!-- Company Sub-tabs -->
+    <string name="tab_attendance">Công</string>
+    <string name="tab_salary">Lương</string>
+    <string name="tab_company_events">Sự kiện</string>
+    <string name="tab_tasks">Việc</string>
+
+    <!-- Life Sub-tabs -->
+    <string name="tab_schedule">Lịch biểu</string>
+    <string name="tab_timeline">Timeline</string>
+    <string name="tab_expense">Chi tiêu</string>
+
+    <!-- Common Actions -->
+    <string name="add">Thêm</string>
+    <string name="save">Lưu</string>
+    <string name="cancel">Huỷ</string>
+    <string name="delete">Xoá</string>
+    <string name="edit">Sửa</string>
+    <string name="close">Đóng</string>
+    <string name="today">Hôm nay</string>
+    <string name="all">Tất cả</string>
+    <string name="empty_list">Chưa có dữ liệu</string>
+    <string name="confirm_delete">Xác nhận xoá mục này?</string>
+    <string name="note_hint">Ghi chú</string>
+    <string name="title_hint">Tiêu đề</string>
+    <string name="required_field">Vui lòng nhập đầy đủ thông tin</string>
+    <string name="saved_success">Đã lưu thành công</string>
+    <string name="deleted_success">Đã xoá</string>
+
+    <!-- Today / Home -->
+    <string name="greeting_morning">Chào buổi sáng</string>
+    <string name="greeting_afternoon">Chào buổi chiều</string>
+    <string name="greeting_evening">Chào buổi tối</string>
+    <string name="today_lunar_prefix">Âm lịch:</string>
+    <string name="upcoming_holiday">Sắp tới: %1$s (%2$d ngày)</string>
+    <string name="today_is_holiday">Hôm nay: %1$s</string>
+    <string name="quick_checkin">Chấm vào</string>
+    <string name="quick_checkout">Chấm ra</string>
+    <string name="checked_in_at">Vào: %1$s</string>
+    <string name="checked_out_at">Ra: %1$s</string>
+    <string name="not_checked">Chưa chấm</string>
+    <string name="today_timeline">Lịch trình hôm nay</string>
+    <string name="today_expense_label">Chi tiêu hôm nay</string>
+    <string name="today_tasks_label">Việc cần làm</string>
+    <string name="today_interviews_label">Phỏng vấn chờ</string>
+
+    <!-- Calendar -->
+    <string name="lunar_date_label">Âm lịch %1$d/%2$d%3$s · Năm %4$s</string>
+    <string name="lunar_leap_suffix"> (nhuận)</string>
+    <string name="can_chi_day">Ngày %1$s · Tháng %2$s</string>
+    <string name="auspicious_hours">Giờ hoàng đạo: %1$s</string>
+    <string name="solar_term_label">Tiết khí: %1$s</string>
+    <string name="add_calendar_event">Thêm sự kiện / ngày giỗ</string>
+    <string name="event_type_anniversary">Kỷ niệm</string>
+    <string name="event_type_death">Ngày giỗ</string>
+    <string name="event_type_birthday">Sinh nhật</string>
+    <string name="event_type_personal">Cá nhân</string>
+    <string name="event_type_holiday">Ngày lễ</string>
+    <string name="date_type_solar">Dương lịch</string>
+    <string name="date_type_lunar">Âm lịch</string>
+    <string name="repeat_yearly">Lặp hằng năm</string>
+    <string name="repeat_monthly">Lặp hằng tháng</string>
+    <string name="repeat_none">Không lặp</string>
+    <string name="remind_before_days">Nhắc trước (ngày)</string>
+    <string name="remind_time">Giờ nhắc</string>
+    <string name="no_events_day">Không có sự kiện trong ngày này</string>
+
+    <!-- Company: Attendance -->
+    <string name="check_in">Check-in</string>
+    <string name="check_out">Check-out</string>
+    <string name="work_days">Ngày công</string>
+    <string name="paid_leave">Phép năm</string>
+    <string name="ot_hours">Tăng ca</string>
+    <string name="late_count">Đi muộn</string>
+    <string name="edit_attendance">Chỉnh sửa chấm công</string>
+    <string name="day_type_work">Đi làm</string>
+    <string name="day_type_paid_leave">Nghỉ phép (có lương)</string>
+    <string name="day_type_unpaid_leave">Nghỉ không lương</string>
+    <string name="day_type_holiday">Nghỉ lễ</string>
+    <string name="day_type_off">Ngày nghỉ</string>
+    <string name="ot_weekday">OT thường (150%)</string>
+    <string name="ot_weekend">OT cuối tuần (200%)</string>
+    <string name="ot_holiday">OT lễ Tết (300%)</string>
+    <string name="ot_minutes_hint">Số phút OT</string>
+    <string name="late_badge">Muộn %1$dp</string>
+    <string name="on_time_badge">Đúng giờ</string>
+
+    <!-- Company: Salary -->
+    <string name="net_salary">Lương thực nhận (Net)</string>
+    <string name="gross_salary">Tổng thu nhập (Gross)</string>
+    <string name="work_salary">Lương ngày công</string>
+    <string name="ot_salary">Tiền tăng ca (OT)</string>
+    <string name="allowance_total">Phụ cấp</string>
+    <string name="bonus_total">Thưởng</string>
+    <string name="insurance_total">BHXH / BHYT / BHTN (10.5%)</string>
+    <string name="pit_tax">Thuế TNCN (Biểu 2026)</string>
+    <string name="other_deduction">Khấu trừ khác</string>
+    <string name="salary_config_btn">Cấu hình lương</string>
+    <string name="add_adjustment">Thêm thưởng / trừ</string>
+    <string name="salary_6m_chart">Biểu đồ lương 6 tháng</string>
+    <string name="base_salary_label">Lương cơ bản (VNĐ)</string>
+    <string name="insurance_salary_label">Lương đóng BH (VNĐ)</string>
+    <string name="standard_days_label">Ngày công chuẩn / tháng</string>
+    <string name="dependents_label">Số người phụ thuộc</string>
+    <string name="allowance_taxable_label">Phụ cấp chịu thuế (VNĐ)</string>
+    <string name="allowance_exempt_label">Phụ cấp miễn thuế (VNĐ)</string>
+    <string name="personal_deduction_label">Giảm trừ bản thân (2026: 15.5tr)</string>
+    <string name="dependent_deduction_label">Giảm trừ NPT (2026: 6.2tr)</string>
+    <string name="insurance_cap_label">Trần đóng BH (2026: 50.6tr)</string>
+    <string name="restore_vn_2026">Mặc định luật VN 2026</string>
+    <string name="adjustment_bonus">Thưởng</string>
+    <string name="adjustment_deduction">Khấu trừ</string>
+    <string name="amount_hint">Số tiền (VNĐ)</string>
+
+    <!-- Company: Events & Tasks -->
+    <string name="add_company_event">Thêm sự kiện công ty</string>
+    <string name="location_hint">Địa điểm / Phòng họp</string>
+    <string name="add_task">Thêm việc cần làm</string>
+    <string name="priority_low">Thấp</string>
+    <string name="priority_medium">Trung bình</string>
+    <string name="priority_high">Cao</string>
+    <string name="status_todo">Cần làm</string>
+    <string name="status_doing">Đang làm</string>
+    <string name="status_done">Xong</string>
+
+    <!-- Life: Schedule, Timeline, Expense -->
+    <string name="add_schedule">Thêm lịch học / đi làm</string>
+    <string name="schedule_class">Lịch học</string>
+    <string name="schedule_work">Lịch đi làm</string>
+    <string name="place_hint">Địa điểm / Phòng học</string>
+    <string name="person_hint">Giảng viên / Quản lý</string>
+    <string name="hourly_rate_hint">Lương giờ (tuỳ chọn)</string>
+    <string name="add_timeline">Thêm mốc timeline</string>
+    <string name="expense_income">Thu nhập</string>
+    <string name="expense_spend">Chi tiêu</string>
+    <string name="expense_balance">Còn lại</string>
+    <string name="add_transaction">Thêm giao dịch</string>
+    <string name="set_budget">Đặt ngân sách</string>
+    <string name="budget_progress">Ngân sách tháng: %1$s / %2$s (%3$d%%)</string>
+    <string name="budget_warning_80">Sắp chạm hạn mức ngân sách!</string>
+    <string name="budget_warning_100">Đã vượt ngân sách tháng!</string>
+    <string name="no_budget_set">Chưa đặt hạn mức ngân sách tháng</string>
+
+    <!-- Jobs / Interview Tracker -->
+    <string name="add_job">Thêm job phỏng vấn</string>
+    <string name="company_name_hint">Tên công ty</string>
+    <string name="position_hint">Vị trí ứng tuyển</string>
+    <string name="source_hint">Nguồn (LinkedIn, TopCV…)</string>
+    <string name="expected_salary_hint">Mức lương mong muốn</string>
+    <string name="job_applied">Đã nộp</string>
+    <string name="job_interviewing">Phỏng vấn</string>
+    <string name="job_waiting">Chờ KQ</string>
+    <string name="job_passed">Pass</string>
+    <string name="job_failed">Fail</string>
+    <string name="job_offered">Offer</string>
+    <string name="job_accepted">Nhận offer</string>
+    <string name="job_declined">Từ chối</string>
+    <string name="add_interview_round">Thêm vòng phỏng vấn</string>
+    <string name="round_name_hint">Tên vòng (HR, Tech, Final…)</string>
+    <string name="interview_online">Online</string>
+    <string name="interview_offline">Trực tiếp</string>
+    <string name="expected_result_date">Hẹn có kết quả</string>
+    <string name="result_pending">Chờ KQ</string>
+    <string name="result_pass">Đạt (Pass)</string>
+    <string name="result_fail">Trượt (Fail)</string>
+    <string name="offer_section">Thông tin Offer</string>
+    <string name="edit_offer">Cập nhật Offer</string>
+    <string name="offer_salary_hint">Mức lương Offer</string>
+    <string name="offer_benefits_hint">Phúc lợi / Thưởng</string>
+    <string name="offer_deadline_hint">Hạn phản hồi</string>
+    <string name="job_stats_format">Tổng: %1$d · Phỏng vấn: %2$d · Pass/Offer: %3$d · Fail: %4$d</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Cài đặt</string>
+    <string name="setting_language">Ngôn ngữ</string>
+    <string name="setting_background">Hình nền ứng dụng</string>
+    <string name="setting_theme">Chế độ sáng / tối</string>
+    <string name="theme_system">Theo hệ thống</string>
+    <string name="theme_light">Sáng</string>
+    <string name="theme_dark">Tối</string>
+    <string name="setting_work_shift">Ca làm việc</string>
+    <string name="setting_salary">Cấu hình lương &amp; thuế VN</string>
+    <string name="setting_notifications">Thông báo &amp; Nhắc nhở</string>
+    <string name="setting_holidays">Hiển thị ngày lễ</string>
+    <string name="setting_backup_export">Xuất dữ liệu sao lưu (JSON)</string>
+    <string name="setting_backup_import">Khôi phục từ file sao lưu</string>
+    <string name="backup_export_success">Đã xuất file sao lưu thành công</string>
+    <string name="backup_import_success">Đã khôi phục dữ liệu thành công</string>
+    <string name="backup_error">Lỗi sao lưu / khôi phục: %1$s</string>
+    <string name="shift_start_label">Giờ vào ca</string>
+    <string name="shift_end_label">Giờ tan ca</string>
+    <string name="shift_break_label">Nghỉ trưa (phút)</string>
+    <string name="shift_grace_label">Cho phép trễ (phút)</string>
+    <string name="remind_checkin_label">Nhắc chấm công vào / ra</string>
+    <string name="show_solar_holidays">Ngày lễ Dương lịch</string>
+    <string name="show_lunar_holidays">Ngày lễ Âm lịch</string>
+
+    <!-- Backgrounds -->
+    <string name="bg_aurora">Aurora (Mặc định)</string>
+    <string name="bg_tet">Sắc Xuân</string>
+    <string name="bg_ocean">Biển Xanh</string>
+    <string name="bg_forest">Rừng Xanh</string>
+    <string name="bg_minimal">Tối giản</string>
+
+    <!-- Days of week short -->
+    <string name="mon_short">T2</string>
+    <string name="tue_short">T3</string>
+    <string name="wed_short">T4</string>
+    <string name="thu_short">T5</string>
+    <string name="fri_short">T6</string>
+    <string name="sat_short">T7</string>
+    <string name="sun_short">CN</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_calendar">Lịch &amp; Ngày giỗ</string>
+    <string name="notif_channel_attendance">Chấm công</string>
+    <string name="notif_channel_task">Việc cần làm &amp; Sự kiện</string>
+    <string name="notif_channel_interview">Phỏng vấn &amp; Offer</string>
+    <string name="notif_channel_budget">Ngân sách &amp; Chi tiêu</string>
 </resources>
